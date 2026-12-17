@@ -1,6 +1,6 @@
 # Douglas — Desenvolvimento de Software
 
-Site da empresa de Douglas da Costa Santos, microempreendedor individual (MEI): desenvolvimento de software no geral.
+Site de Douglas da Costa Santos, estudante de Análise e Desenvolvimento de Sistemas: desenvolvimento de software no geral.
 
 Sistemas sob medida, sites e sistemas web, automação e integrações, suporte e evolução contínua — para qualquer tipo de empresa.
 
