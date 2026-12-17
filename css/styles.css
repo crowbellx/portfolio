@@ -26,6 +26,7 @@ a{color:inherit}
 .marca-selo{width:32px;height:32px;flex:none;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;border:1px solid var(--ink);transition:background .15s,border-color .15s}
 .marca:hover .marca-selo{background:var(--urucum);border-color:var(--urucum)}
 .marca-nome{font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:-.01em;white-space:nowrap}
+.marca-nome small{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--urucum);margin-left:8px}
 .nav{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--ink-muted)}
 .nav a{text-decoration:none;transition:color .15s}
 .nav a:hover{color:var(--ink)}

@@ -1,9 +1,10 @@
-# Portfólio — Douglas da Costa Santos
+# Douglas — Desenvolvimento de Software
 
-Site pessoal de Douglas da Costa Santos: serviços, projetos e contato.
+Site da empresa de Douglas da Costa Santos, microempreendedor individual (MEI): desenvolvimento de software no geral.
 
-Sistemas sob medida, de todo tipo, para qualquer empresa e operação — vendas, financeiro, atendimento, estoque e processos internos. Automação de processos, suporte e evolução contínua.
+Sistemas sob medida, sites e sistemas web, automação e integrações, suporte e evolução contínua — para qualquer tipo de empresa.
 
+- Site: https://douglascode.vercel.app
 - E-mail: enjubarte@gmail.com
 - LinkedIn: https://www.linkedin.com/in/enjubarte
 - Itajaí/SC · atendimento remoto
